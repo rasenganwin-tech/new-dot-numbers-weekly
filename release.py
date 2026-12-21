@@ -81,7 +81,7 @@ def body_for(c, pages):
               " · ".join(f"[{e['state']}]({url(e)}) ({by.get(st, 0):,})" for st, e in sorted(pages.items(), key=lambda kv: kv[1]["state"])), "",
               f"Full weekly file (every row, unmasked): {SITE}/new-dot-leads/?ref=github", "",
               "To get a note every Monday: **Watch → Custom → Releases** on this repository.", "",
-              "Rasengan Data is not affiliated with FMCSA or the US Department of Transportation."]
+              "Rasengan LLC is not affiliated with FMCSA or the US Department of Transportation."]
     return "\n".join(lines)
 
 

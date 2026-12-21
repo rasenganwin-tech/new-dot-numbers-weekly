@@ -2,7 +2,7 @@
 
 Every week about 1,800 trucking companies get a USDOT number from FMCSA (the Federal Motor Carrier Safety Administration). Our weekly file of new DOT leads is built every Monday: it has every carrier registered in the last 21 days that was not in an earlier file, so each carrier appears in one file only. This repository holds a free 100-row sample of that file, with every column the paid file has.
 
-<!--SAMPLE-->Current sample: 100 of the 2,737 carriers registered 2026-11-23 to 2026-12-11.<!--/SAMPLE-->
+<!--SAMPLE-->Current sample: 100 of the 2,881 carriers registered 2026-11-30 to 2026-12-18.<!--/SAMPLE-->
 
 File: [`sample/new-usdot-carriers-sample.csv`](sample/new-usdot-carriers-sample.csv). It opens in Excel or Google Sheets.
 
@@ -29,7 +29,7 @@ The full file (every carrier in this week's file, all columns unmasked, as a CSV
 
 Source: the FMCSA Motor Carrier Census (dataset az4n-8mr2 on data.transportation.gov), a US federal public record. Contact details are as filed by each carrier and are not verified by FMCSA. If you contact these businesses, follow the TCPA, do-not-call, CAN-SPAM and state rules that apply to you.
 
-**Rasengan Data is not affiliated with FMCSA or the US Department of Transportation.**
+**Rasengan LLC is not affiliated with FMCSA or the US Department of Transportation.**
 
 ## Licence
 
@@ -37,4 +37,4 @@ The sample file and `update_sample.py` are released under the MIT licence (see [
 
 `update_sample.py` rebuilds the sample from the newest weekly zip: `python3 update_sample.py [folder-with-weekly-zips]`.
 
-Rasengan Data, https://rasengan.win
+Rasengan LLC, https://rasengan.win

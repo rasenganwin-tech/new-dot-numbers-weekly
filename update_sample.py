@@ -24,7 +24,7 @@ DEFAULT_SRC = HERE.parents[1] / "ventures" / "15" / "products" / "new-usdot-regi
 SRC = Path(sys.argv[1] if len(sys.argv) > 1 else os.environ.get("NEWDOT_ZIP_DIR", DEFAULT_SRC))
 OUT = HERE / "sample" / "new-usdot-carriers-sample.csv"
 N = 100
-SOURCE_LINE = "# Source: Rasengan Data, new USDOT carriers weekly, https://rasengan.win/new-dot-leads/?ref=csv"
+SOURCE_LINE = "# Source: Rasengan LLC, new USDOT carriers weekly, https://rasengan.win/new-dot-leads/?ref=csv"
 ENTITY = re.compile(r"\b(LLC|L\.?L\.?C|INC|CORP|CORPORATION|COMPANY|CO|LTD|LP|LLP|PLLC)\.?,?\s*$", re.I)
 
 
